@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Adobo",
+    "main_ingredient": "Pork or Chicken",
+    "region_of_origin": "Nationwide",
+    "flavor_profile": "Savory, Tangy",
+    "cooking_method": "Braised",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Sinigang",
+    "main_ingredient": "Pork",
+    "region_of_origin": "Nationwide",
+    "flavor_profile": "Sour, Savory",
+    "cooking_method": "Boiled",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Lechon",
+    "main_ingredient": "Whole Pig",
+    "region_of_origin": "Cebu",
+    "flavor_profile": "Savory, Smoky",
+    "cooking_method": "Roasted",
+    "typically_served_with": "Liver Sauce"
+  },
+  {
+    "name": "Kare-Kare",
+    "main_ingredient": "Oxtail",
+    "region_of_origin": "Pampanga",
+    "flavor_profile": "Nutty, Savory",
+    "cooking_method": "Stewed",
+    "typically_served_with": "Bagoong (Shrimp Paste)"
+  },
+  {
+    "name": "Pancit Canton",
+    "main_ingredient": "Egg Noodles",
+    "region_of_origin": "Nationwide",
+    "flavor_profile": "Savory, Umami",
+    "cooking_method": "Stir-fried",
+    "typically_served_with": "Calamansi"
+  },
+  {
+    "name": "Sisig",
+    "main_ingredient": "Pig Face and Ears",
+    "region_of_origin": "Pampanga",
+    "flavor_profile": "Savory, Spicy",
+    "cooking_method": "Grilled then Fried",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Bicol Express",
+    "main_ingredient": "Pork Belly",
+    "region_of_origin": "Bicol",
+    "flavor_profile": "Spicy, Creamy",
+    "cooking_method": "Simmered in Coconut Milk",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Laing",
+    "main_ingredient": "Taro Leaves",
+    "region_of_origin": "Bicol",
+    "flavor_profile": "Spicy, Creamy",
+    "cooking_method": "Simmered in Coconut Milk",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Pinakbet",
+    "main_ingredient": "Mixed Vegetables",
+    "region_of_origin": "Ilocos",
+    "flavor_profile": "Savory, Earthy",
+    "cooking_method": "Sauteed",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Bulalo",
+    "main_ingredient": "Beef Shank and Bone Marrow",
+    "region_of_origin": "Batangas",
+    "flavor_profile": "Savory, Rich",
+    "cooking_method": "Boiled",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Tinolang Manok",
+    "main_ingredient": "Chicken",
+    "region_of_origin": "Nationwide",
+    "flavor_profile": "Savory, Mild",
+    "cooking_method": "Boiled",
+    "typically_served_with": "Steamed Rice"
+  },
+  {
+    "name": "Halo-Halo",
+    "main_ingredient": "Shaved Ice and Mixed Sweets",
+    "region_of_origin": "Nationwide",
+    "flavor_profile": "Sweet, Creamy",
+    "cooking_method": "Assembled (No Cook)",
+    "typically_served_with": "Evaporated Milk"
+  }
+]
